@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Geist (UI) + Geist Mono (figures) + Instrument Serif (landing
+      display only). Inter was swapped out per the redesign audit; see
+      docs/design/design-system.md § Typography. -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>MailMole — one inbox for every account</title>
+    <meta
+      name="description"
+      content="MailMole pulls Gmail, Outlook, and any IMAP account into a single chat-like timeline, with AI triage that never sends or deletes without you."
+    />
+    <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MailMole" />
+    <meta property="og:title" content="MailMole — one inbox for every account" />
+    <meta
+      property="og:description"
+      content="All your email, one calm chat-like timeline. AI triages and summarizes; you keep send and delete."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MailMole — one inbox for every account" />
+    <meta
+      name="twitter:description"
+      content="All your email, one calm chat-like timeline. AI triages and summarizes; you keep send and delete."
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Bundle script is injected here by HtmlWebpackPlugin when running the
+      webpack-dev-server. In prod the backend EJS shell (views/index.ejs)
+      references /bundle.js instead — this file is only a template. -->
+  </body>
+</html>
